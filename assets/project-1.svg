@@ -4,24 +4,37 @@
   </defs>
   <rect width="800" height="500" fill="#f6f5ef"/>
   <rect width="800" height="500" fill="url(#g)"/>
-  <text x="40" y="56" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700" fill="#b83a36" letter-spacing="1.5">PROJECT 01 · LONG-HORIZON PLANNING</text>
-  <rect x="40" y="90" width="180" height="86" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/>
-  <text x="130" y="125" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700" fill="#17211f">GOAL ONLY</text>
-  <text x="130" y="152" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#62706d">"finish the routine"</text>
-  <path d="M220 133 H290" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 5"/>
-  <rect x="290" y="90" width="200" height="86" rx="8" fill="#e7f3ef" stroke="#0f766e" stroke-width="2"/>
-  <text x="390" y="125" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700" fill="#0f766e">2B PLANNER</text>
-  <text x="390" y="152" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#42645e">synthetic chains</text>
-  <path d="M490 133 H560" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 5"/>
-  <rect x="560" y="76" width="200" height="114" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/>
-  <g font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#17211f">
-    <rect x="578" y="92" width="164" height="26" rx="5" fill="#e7f3ef"/><text x="660" y="110" text-anchor="middle">SKILL 01</text>
-    <rect x="578" y="123" width="164" height="26" rx="5" fill="#fbf0d4"/><text x="660" y="141" text-anchor="middle">SKILL 02</text>
-    <rect x="578" y="154" width="164" height="26" rx="5" fill="#f8e9e7"/><text x="660" y="172" text-anchor="middle">SKILL 03</text>
+  <text x="40" y="56" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700" fill="#b83a36" letter-spacing="1.5">J-VLM · END-TO-END OPTIMIZATION</text>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#17211f">
+    <text x="40" y="112">TTFT P50 (ms)</text>
+    <text x="420" y="112">ViT calls / KV capacity</text>
   </g>
-  <path d="M70 360 L160 280 L260 330 L370 245 L500 310 L620 230 L730 285" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
-  <path d="M70 400 L160 320 L260 370 L370 285 L500 350 L620 270 L730 325" fill="none" stroke="#b7791f" stroke-width="2" stroke-dasharray="5 6" opacity="0.6"/>
-  <g fill="#0f766e"><circle cx="70" cy="360" r="6"/><circle cx="160" cy="280" r="6"/><circle cx="260" cy="330" r="6"/><circle cx="370" cy="245" r="6"/><circle cx="500" cy="310" r="6"/><circle cx="620" cy="230" r="6"/></g>
-  <circle cx="730" cy="285" r="10" fill="#b83a36"/>
-  <text x="40" y="460" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#62706d">Replace with a demo screenshot or video poster</text>
+
+  <!-- 左：TTFT 对比 -->
+  <rect x="40" y="132" width="230" height="52" rx="6" fill="#f8e9e7" stroke="#e6c3bf"/>
+  <text x="56" y="164" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#8e2e2a">Upstream  46.38</text>
+  <rect x="40" y="200" width="138" height="52" rx="6" fill="#e7f3ef" stroke="#0f766e" stroke-width="2"/>
+  <text x="56" y="232" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#0f766e">J-VLM  27.82</text>
+  <text x="40" y="288" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700" fill="#0f766e">−40.0%</text>
+  <text x="40" y="312" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#62706d">pool200 · 4 GiB KV budget</text>
+
+  <!-- 右：模块指标 -->
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12">
+    <rect x="420" y="132" width="340" height="56" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/>
+    <text x="438" y="157" font-weight="700" fill="#0f766e">Vision-Tail Prefix Cache</text>
+    <text x="438" y="176" fill="#62706d">ViT 378 → 231 · TTFT P50 −32.3%</text>
+
+    <rect x="420" y="200" width="340" height="56" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/>
+    <text x="438" y="225" font-weight="700" fill="#0f766e">FP8 Paged KV + Triton</text>
+    <text x="438" y="244" fill="#62706d">4096 → 2112 B · KV 1.939×</text>
+
+    <rect x="420" y="268" width="340" height="56" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/>
+    <text x="438" y="293" font-weight="700" fill="#0f766e">Decode CUDA Graph</text>
+    <text x="438" y="312" fill="#62706d">BS=1 ITL 13.005 → 4.255 ms</text>
+  </g>
+
+  <path d="M40 370 L760 370" stroke="#cce3dc" stroke-width="2"/>
+  <text x="40" y="404" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#b7791f">POPE 89.74%  ·  Δ ≤ 0.15 pp vs BF16  ·  mutation tests 6/6</text>
+  <text x="40" y="452" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#62706d">vLLM V1 · Qwen3-VL-4B-Instruct · Triton · torch.compile · Nsight Systems</text>
 </svg>
