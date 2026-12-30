@@ -1,24 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
   <defs>
     <pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#0f766e" stroke-opacity="0.08"/></pattern>
-    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker>
   </defs>
   <rect width="800" height="500" fill="#f6f5ef"/>
   <rect width="800" height="500" fill="url(#g)"/>
-  <text x="40" y="56" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700" fill="#b83a36" letter-spacing="1.5">PROJECT 02 · FAILURE-DRIVEN FLYWHEEL</text>
-  <circle cx="400" cy="285" r="118" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#a)"/>
-  <circle cx="400" cy="285" r="72" fill="#e7f3ef" stroke="#cce3dc" stroke-width="2"/>
-  <text x="400" y="280" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700" fill="#0f766e">ITERATE</text>
-  <text x="400" y="305" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#42645e">failure → data</text>
-  <g font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" text-anchor="middle">
-    <rect x="330" y="112" width="140" height="44" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/><text x="400" y="139" fill="#17211f">1 · EVALUATE</text>
-    <rect x="560" y="263" width="160" height="44" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/><text x="640" y="290" fill="#17211f">2 · DIAGNOSE</text>
-    <rect x="330" y="414" width="140" height="44" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/><text x="400" y="441" fill="#17211f">3 · RESAMPLE</text>
-    <rect x="80" y="263" width="160" height="44" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/><text x="160" y="290" fill="#17211f">4 · POST-TRAIN</text>
+  <text x="40" y="56" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700" fill="#b83a36" letter-spacing="1.5">PROJECT 02 · GGML PATTERN-MATCHING FUSION PASS</text>
+
+  <g font-family="ui-monospace, Menlo, monospace" text-anchor="middle" font-size="13">
+    <rect x="40" y="100" width="180" height="64" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/>
+    <text x="130" y="128" font-weight="700" fill="#17211f">Attention</text>
+    <text x="130" y="149" fill="#62706d">subgraph</text>
+
+    <rect x="40" y="184" width="180" height="64" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/>
+    <text x="130" y="212" font-weight="700" fill="#17211f">FFN / ROPE</text>
+    <text x="130" y="233" fill="#62706d">subgraph</text>
+
+    <rect x="40" y="268" width="180" height="64" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/>
+    <text x="130" y="296" font-weight="700" fill="#17211f">Flash Attn</text>
+    <text x="130" y="317" fill="#62706d">new graph shape</text>
+
+    <path d="M220 132 H310 M220 216 H310 M220 300 H310" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 5"/>
+
+    <rect x="310" y="120" width="190" height="200" rx="10" fill="#e7f3ef" stroke="#0f766e" stroke-width="2"/>
+    <text x="405" y="178" font-size="15" font-weight="700" fill="#0f766e">PATTERN</text>
+    <text x="405" y="204" font-size="15" font-weight="700" fill="#0f766e">MATCHING</text>
+    <text x="405" y="240" font-size="12" fill="#42645e">7 fusion patterns</text>
+    <text x="405" y="262" font-size="12" fill="#42645e">path dispatch</text>
+    <text x="405" y="284" font-size="12" fill="#42645e">Q8_0 ROPE fix</text>
+
+    <path d="M500 220 H570" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 5"/>
+
+    <rect x="570" y="150" width="190" height="140" rx="10" fill="#fffdfa" stroke="#0f766e" stroke-width="2"/>
+    <text x="665" y="204" font-size="16" font-weight="700" fill="#0f766e">LLM BLOCK</text>
+    <text x="665" y="234" font-size="12" fill="#62706d">fused kernel</text>
+    <text x="665" y="256" font-size="12" fill="#62706d">CModel verified</text>
   </g>
-  <path d="M70 90 L70 130 M90 90 L90 120 M110 90 L110 110" stroke="#b83a36" stroke-width="4" stroke-linecap="round"/>
-  <text x="40" y="160" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#62706d">success ↑</text>
-  <rect x="590" y="100" width="170" height="70" rx="8" fill="#e7f3ef" stroke="#0f766e" stroke-width="2"/>
-  <text x="675" y="130" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="700" fill="#0f766e">#1</text>
-  <text x="675" y="154" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#42645e">SIM &amp; REAL</text>
+  <text x="40" y="420" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#b7791f">7 类融合模块  ·  Flash Attention 图结构适配  ·  Q8_0 KV Cache ROPE 修复</text>
+  <text x="40" y="452" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#62706d">llama.cpp / GGML · Shanghai Qusu Chaowei Technology</text>
 </svg>
