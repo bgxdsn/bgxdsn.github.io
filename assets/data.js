@@ -204,10 +204,10 @@ window.SITE_DATA = {
 
   /* ---------- 荣誉奖项 ---------- */
   awards: [
-    { badge: "🏅", year: "2023.06", text: { zh: "第十四届蓝桥杯全国总决赛三等奖", en: "14th Blue Bridge Cup National Finals, Third Prize" } },
-    { badge: "🥇", year: "2023.04", text: { zh: "第十四届蓝桥杯省级一等奖", en: "14th Blue Bridge Cup Provincial First Prize" } },
     { badge: "🥇", year: "2024.12", text: { zh: "第十六届全国大学生数学竞赛省级一等奖", en: "16th National College Mathematics Competition, Provincial First Prize" } },
-    { badge: "🏆", year: "2023.09", text: { zh: "东北三省数学建模联赛一等奖", en: "Northeast China Mathematical Modeling League, First Prize" } }
+    { badge: "🏆", year: "2023.09", text: { zh: "东北三省数学建模联赛一等奖", en: "Northeast China Mathematical Modeling League, First Prize" } },
+    { badge: "🏅", year: "2023.06", text: { zh: "第十四届蓝桥杯全国总决赛三等奖", en: "14th Blue Bridge Cup National Finals, Third Prize" } },
+    { badge: "🥇", year: "2023.04", text: { zh: "第十四届蓝桥杯省级一等奖", en: "14th Blue Bridge Cup Provincial First Prize" } }
   ],
 
   footer: {
