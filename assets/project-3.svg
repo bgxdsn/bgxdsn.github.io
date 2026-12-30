@@ -4,20 +4,34 @@
   </defs>
   <rect width="800" height="500" fill="#f6f5ef"/>
   <rect width="800" height="500" fill="url(#g)"/>
-  <text x="40" y="56" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700" fill="#b83a36" letter-spacing="1.5">PROJECT 03 · SIM–REAL DIGITAL TWIN</text>
-  <rect x="48" y="96" width="330" height="300" rx="10" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/>
-  <rect x="422" y="96" width="330" height="300" rx="10" fill="#e7f3ef" stroke="#0f766e" stroke-width="2"/>
-  <text x="213" y="132" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700" fill="#17211f">SIMULATION</text>
-  <text x="587" y="132" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700" fill="#0f766e">REAL ROBOT</text>
-  <g stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round">
-    <path d="M110 320 L170 240 L250 210 L320 270"/>
-    <path d="M484 320 L544 240 L624 210 L694 270"/>
+  <text x="40" y="56" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700" fill="#b83a36" letter-spacing="1.5">PROJECT 03 · OPENCL GROUPED Q4_0 KV QUANTIZATION</text>
+
+  <g font-family="ui-monospace, Menlo, monospace" text-anchor="middle">
+    <rect x="40" y="110" width="170" height="110" rx="8" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/>
+    <text x="125" y="150" font-size="14" font-weight="700" fill="#17211f">K / V FP16</text>
+    <text x="125" y="178" font-size="12" fill="#62706d">32-channel groups</text>
+
+    <path d="M210 165 H270" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 5"/>
+
+    <rect x="270" y="110" width="180" height="110" rx="8" fill="#e7f3ef" stroke="#0f766e" stroke-width="2"/>
+    <text x="360" y="150" font-size="14" font-weight="700" fill="#0f766e">AbsMax Scale</text>
+    <text x="360" y="178" font-size="12" fill="#42645e">per group</text>
+
+    <path d="M450 165 H510" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 5"/>
+
+    <rect x="510" y="110" width="250" height="110" rx="8" fill="#fffdfa" stroke="#0f766e" stroke-width="2"/>
+    <text x="635" y="150" font-size="14" font-weight="700" fill="#0f766e">INT4 + PAIR PACK</text>
+    <text x="635" y="178" font-size="12" fill="#62706d">dual FP16 / INT4 outputs</text>
   </g>
-  <g fill="#b7791f"><circle cx="170" cy="240" r="7"/><circle cx="250" cy="210" r="7"/><circle cx="544" cy="240" r="7"/><circle cx="624" cy="210" r="7"/></g>
-  <circle cx="320" cy="270" r="9" fill="#b83a36"/>
-  <circle cx="694" cy="270" r="9" fill="#b83a36"/>
-  <path d="M378 246 H422" stroke="#0f766e" stroke-width="3" stroke-dasharray="5 5"/>
-  <path d="M213 356 H587" stroke="#b83a36" stroke-width="2" stroke-dasharray="4 6" opacity="0.6"/>
-  <text x="400" y="380" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#62706d">RSI alignment · zero-shot transfer</text>
-  <text x="40" y="452" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#62706d">Replace with your own sim/real comparison figure</text>
+
+  <rect x="40" y="260" width="720" height="76" rx="8" fill="#e7f3ef" stroke="#cce3dc" stroke-width="2"/>
+  <text x="64" y="292" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#0f766e">enable_kv_quant  ·  compile-time switch</text>
+  <text x="64" y="316" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#42645e">compatible with original FP16 execution path and low-bit quantized path</text>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">
+    <text x="40" y="390" fill="#0f766e">56 / 56 tests passed</text>
+    <text x="350" y="390" fill="#b7791f">114,240 scales exact</text>
+    <text x="40" y="420" fill="#b83a36">diff rate ≈ 0.0011% (21 / 1,827,840 B)</text>
+  </g>
+  <text x="40" y="458" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#62706d">OpenCL · Attention FC Kernel · Q4_0 grouped quantization</text>
 </svg>
