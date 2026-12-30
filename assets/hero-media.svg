@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#0f766e" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdfa"/>
+      <stop offset="1" stop-color="#eef6f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="#f6f5ef"/>
+  <rect width="1280" height="640" fill="url(#g)"/>
+  <rect x="48" y="48" width="1184" height="544" rx="14" fill="url(#panel)" stroke="#cce3dc" stroke-width="2"/>
+  <text x="88" y="104" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700" fill="#b83a36" letter-spacing="2">FEATURED WORK / DEMO PLACEHOLDER</text>
+  <text x="88" y="145" font-family="-apple-system, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#17211f">Goal → Plan → Skills → Real-Robot Execution</text>
+
+  <!-- 流程节点 -->
+  <g font-family="ui-monospace, Menlo, monospace" text-anchor="middle">
+    <rect x="88" y="222" width="210" height="120" rx="10" fill="#ffffff" stroke="#d9ded7" stroke-width="2"/>
+    <text x="193" y="272" font-size="16" font-weight="700" fill="#0f766e">01 · GOAL</text>
+    <text x="193" y="304" font-size="13" fill="#62706d">User instruction</text>
+
+    <rect x="368" y="222" width="230" height="120" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+    <text x="483" y="272" font-size="16" font-weight="700" fill="#0f766e">02 · PLANNER</text>
+    <text x="483" y="304" font-size="13" fill="#62706d">Task decomposition</text>
+
+    <rect x="668" y="222" width="230" height="120" rx="10" fill="#ffffff" stroke="#d9ded7" stroke-width="2"/>
+    <text x="783" y="272" font-size="16" font-weight="700" fill="#0f766e">03 · POLICY</text>
+    <text x="783" y="304" font-size="13" fill="#62706d">Action chunks</text>
+
+    <rect x="968" y="222" width="224" height="120" rx="10" fill="#e7f3ef" stroke="#0f766e" stroke-width="2"/>
+    <text x="1080" y="272" font-size="16" font-weight="700" fill="#0f766e">04 · HARDWARE</text>
+    <text x="1080" y="304" font-size="13" fill="#42645e">Real robot</text>
+  </g>
+
+  <!-- 连接轨迹 -->
+  <path d="M298 282 H368 M598 282 H668 M898 282 H968" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="M193 440 C 380 360, 520 500, 700 420 S 1020 500, 1140 410" fill="none" stroke="#b7791f" stroke-width="3" opacity="0.75"/>
+  <circle cx="193" cy="440" r="6" fill="#0f766e"/>
+  <circle cx="700" cy="420" r="6" fill="#0f766e"/>
+  <circle cx="1140" cy="410" r="9" fill="#b83a36"/>
+  <text x="88" y="540" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#62706d">Tip: replace this SVG with your own demo video (.mp4) or screenshot in assets/data.js</text>
+</svg>

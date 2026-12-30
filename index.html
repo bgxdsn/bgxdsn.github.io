@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="个人学术与工程作品集主页">
+  <meta name="theme-color" content="#0f766e">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Personal Homepage">
+  <meta property="og:description" content="Personal academic and engineering portfolio">
+  <title>Personal Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" id="skip-link" href="#main">跳到正文</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <div class="shell">
+    <div class="site-controls" role="group" aria-label="Site settings">
+      <button class="control-btn lang-toggle" id="lang-toggle" type="button" aria-label="切换语言" title="Switch language">EN</button>
+      <button class="control-btn theme-toggle" id="theme-toggle" type="button" aria-label="切换明暗主题" title="Toggle dark / light mode"><span aria-hidden="true">🌓</span></button>
+    </div>
+
+    <div class="mobile-id" id="mobile-id"></div>
+
+    <details class="mobile-nav">
+      <summary id="mobile-nav-summary">目录</summary>
+      <nav class="mobile-nav-body" id="mobile-nav-body" aria-label="页面导航"></nav>
+    </details>
+
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main" id="main"></main>
+  </div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>

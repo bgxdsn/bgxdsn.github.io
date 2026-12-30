@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#0f766e" stroke-opacity="0.08"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="#f6f5ef"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <text x="40" y="56" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700" fill="#b83a36" letter-spacing="1.5">PROJECT 03 · SIM–REAL DIGITAL TWIN</text>
+  <rect x="48" y="96" width="330" height="300" rx="10" fill="#fffdfa" stroke="#d9ded7" stroke-width="2"/>
+  <rect x="422" y="96" width="330" height="300" rx="10" fill="#e7f3ef" stroke="#0f766e" stroke-width="2"/>
+  <text x="213" y="132" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700" fill="#17211f">SIMULATION</text>
+  <text x="587" y="132" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700" fill="#0f766e">REAL ROBOT</text>
+  <g stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M110 320 L170 240 L250 210 L320 270"/>
+    <path d="M484 320 L544 240 L624 210 L694 270"/>
+  </g>
+  <g fill="#b7791f"><circle cx="170" cy="240" r="7"/><circle cx="250" cy="210" r="7"/><circle cx="544" cy="240" r="7"/><circle cx="624" cy="210" r="7"/></g>
+  <circle cx="320" cy="270" r="9" fill="#b83a36"/>
+  <circle cx="694" cy="270" r="9" fill="#b83a36"/>
+  <path d="M378 246 H422" stroke="#0f766e" stroke-width="3" stroke-dasharray="5 5"/>
+  <path d="M213 356 H587" stroke="#b83a36" stroke-width="2" stroke-dasharray="4 6" opacity="0.6"/>
+  <text x="400" y="380" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#62706d">RSI alignment · zero-shot transfer</text>
+  <text x="40" y="452" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#62706d">Replace with your own sim/real comparison figure</text>
+</svg>
