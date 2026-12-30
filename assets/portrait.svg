@@ -10,10 +10,10 @@
   </defs>
   <rect width="372" height="496" fill="url(#bg)"/>
   <rect width="372" height="496" fill="url(#grid)"/>
-  <circle cx="186" cy="180" r="76" fill="#0f766e" opacity="0.9"/>
-  <path d="M62 496c0-78 55-132 124-132s124 54 124 132z" fill="#0f766e" opacity="0.9"/>
+  <circle cx="186" cy="180" r="76" fill="#0f766e" opacity="0.92"/>
+  <path d="M62 496c0-78 55-132 124-132s124 54 124 132z" fill="#0f766e" opacity="0.92"/>
   <circle cx="186" cy="180" r="96" fill="none" stroke="#b83a36" stroke-width="2" stroke-dasharray="6 8" opacity="0.55"/>
   <path d="M40 340 C 120 260, 240 260, 332 340" fill="none" stroke="#b7791f" stroke-width="2" stroke-dasharray="4 6" opacity="0.7"/>
-  <text x="186" y="202" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="52" font-weight="700" fill="#ffffff" letter-spacing="2">ZL</text>
-  <text x="186" y="458" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="600" fill="#ffffff" opacity="0.9">REPLACE WITH PORTRAIT</text>
+  <text x="186" y="202" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="48" font-weight="700" fill="#ffffff" letter-spacing="2">JHB</text>
+  <text x="186" y="458" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#ffffff" opacity="0.9">REPLACE WITH PORTRAIT</text>
 </svg>
