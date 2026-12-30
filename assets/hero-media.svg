@@ -11,33 +11,42 @@
   <rect width="1280" height="640" fill="#f6f5ef"/>
   <rect width="1280" height="640" fill="url(#g)"/>
   <rect x="48" y="48" width="1184" height="544" rx="14" fill="url(#panel)" stroke="#cce3dc" stroke-width="2"/>
-  <text x="88" y="104" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700" fill="#b83a36" letter-spacing="2">FEATURED WORK / DEMO PLACEHOLDER</text>
-  <text x="88" y="145" font-family="-apple-system, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#17211f">Goal → Plan → Skills → Real-Robot Execution</text>
+  <text x="88" y="104" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700" fill="#b83a36" letter-spacing="2">J-VLM · VLLM V1 + QWEN3-VL-4B · SINGLE H100</text>
+  <text x="88" y="146" font-family="-apple-system, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#17211f">Multimodal Inference Pipeline · 4 GiB KV Budget · pool200</text>
 
-  <!-- 流程节点 -->
   <g font-family="ui-monospace, Menlo, monospace" text-anchor="middle">
     <rect x="88" y="222" width="210" height="120" rx="10" fill="#ffffff" stroke="#d9ded7" stroke-width="2"/>
-    <text x="193" y="272" font-size="16" font-weight="700" fill="#0f766e">01 · GOAL</text>
-    <text x="193" y="304" font-size="13" fill="#62706d">User instruction</text>
+    <text x="193" y="268" font-size="15" font-weight="700" fill="#0f766e">01 · VISION</text>
+    <text x="193" y="296" font-size="12" fill="#62706d">8962 image tokens</text>
+    <text x="193" y="316" font-size="12" fill="#62706d">96.6% of prompt</text>
 
-    <rect x="368" y="222" width="230" height="120" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
-    <text x="483" y="272" font-size="16" font-weight="700" fill="#0f766e">02 · PLANNER</text>
-    <text x="483" y="304" font-size="13" fill="#62706d">Task decomposition</text>
+    <rect x="368" y="222" width="230" height="120" rx="10" fill="#e7f3ef" stroke="#0f766e" stroke-width="2"/>
+    <text x="483" y="268" font-size="15" font-weight="700" fill="#0f766e">02 · PREFIX CACHE</text>
+    <text x="483" y="296" font-size="12" fill="#42645e">vision-tail 64 rows</text>
+    <text x="483" y="316" font-size="12" fill="#42645e">LRU + refcount</text>
 
     <rect x="668" y="222" width="230" height="120" rx="10" fill="#ffffff" stroke="#d9ded7" stroke-width="2"/>
-    <text x="783" y="272" font-size="16" font-weight="700" fill="#0f766e">03 · POLICY</text>
-    <text x="783" y="304" font-size="13" fill="#62706d">Action chunks</text>
+    <text x="783" y="268" font-size="15" font-weight="700" fill="#0f766e">03 · FP8 PAGED KV</text>
+    <text x="783" y="296" font-size="12" fill="#62706d">SoA 2112 B / block</text>
+    <text x="783" y="316" font-size="12" fill="#62706d">Triton kernels</text>
 
-    <rect x="968" y="222" width="224" height="120" rx="10" fill="#e7f3ef" stroke="#0f766e" stroke-width="2"/>
-    <text x="1080" y="272" font-size="16" font-weight="700" fill="#0f766e">04 · HARDWARE</text>
-    <text x="1080" y="304" font-size="13" fill="#42645e">Real robot</text>
+    <rect x="968" y="222" width="224" height="120" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+    <text x="1080" y="268" font-size="15" font-weight="700" fill="#0f766e">04 · CUDA GRAPH</text>
+    <text x="1080" y="296" font-size="12" fill="#62706d">FULL_AND_PIECEWISE</text>
+    <text x="1080" y="316" font-size="12" fill="#62706d">Decode / Prefill</text>
   </g>
 
-  <!-- 连接轨迹 -->
   <path d="M298 282 H368 M598 282 H668 M898 282 H968" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="7 6"/>
-  <path d="M193 440 C 380 360, 520 500, 700 420 S 1020 500, 1140 410" fill="none" stroke="#b7791f" stroke-width="3" opacity="0.75"/>
-  <circle cx="193" cy="440" r="6" fill="#0f766e"/>
-  <circle cx="700" cy="420" r="6" fill="#0f766e"/>
-  <circle cx="1140" cy="410" r="9" fill="#b83a36"/>
-  <text x="88" y="540" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#62706d">Tip: replace this SVG with your own demo video (.mp4) or screenshot in assets/data.js</text>
+
+  <path d="M88 425 C 300 350, 500 495, 720 410 S 1060 480, 1180 395" fill="none" stroke="#b7791f" stroke-width="3" opacity="0.75"/>
+  <circle cx="88" cy="425" r="6" fill="#0f766e"/>
+  <circle cx="720" cy="410" r="6" fill="#0f766e"/>
+  <circle cx="1180" cy="395" r="9" fill="#b83a36"/>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">
+    <text x="88" y="540" fill="#0f766e">TTFT P50 −40.0% (46.38 → 27.82 ms)</text>
+    <text x="470" y="540" fill="#b83a36">ViT −59.7%</text>
+    <text x="650" y="540" fill="#b7791f">KV +93.8%</text>
+    <text x="850" y="540" fill="#62706d">POPE Δ ≤ 0.15 pp · ITL flat</text>
+  </g>
 </svg>
