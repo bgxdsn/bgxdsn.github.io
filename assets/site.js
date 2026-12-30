@@ -71,7 +71,9 @@
     linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>',
     orcid: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM8.7 17.5H7.3V7.6h1.4v9.9zm-.7-11a.85.85 0 110-1.7.85.85 0 010 1.7zm9.7 11h-1.4v-4.6c0-1.2-.5-1.9-1.5-1.9-.9 0-1.5.6-1.5 1.9v4.6h-1.4v-6.4c0-1.3.3-2.3 1-2.9.6-.5 1.4-.8 2.4-.8 1.8 0 2.4 1.1 2.4 3v7.1z"/></svg>',
     globe: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm6.9 9h-3.1a15.6 15.6 0 00-1.3-5.5A8 8 0 0118.9 11zM12 4c.9 1.2 1.7 3.3 2 7h-4c.3-3.7 1.1-5.8 2-7zM5.1 13h3.1c.3 2.2 1.1 4.3 1.3 5.5A8 8 0 015.1 13zm3.1-2H5.1a8 8 0 014.4-5.5C8.3 6.7 7.5 8.8 7.2 11zM12 20c-.9-1.2-1.7-3.3-2-7h4c-.3 3.7-1.1 5.8-2 7zm2.5-2.5c.2-1.2 1-3.3 1.3-5.5h3.1a8 8 0 01-4.4 5.5z"/></svg>',
-    twitter: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.3 4.3 0 001.88-2.37 8.59 8.59 0 01-2.72 1.04 4.28 4.28 0 00-7.3 3.9A12.14 12.14 0 013.15 4.75a4.28 4.28 0 001.32 5.71 4.24 4.24 0 01-1.94-.54v.05a4.28 4.28 0 003.43 4.2 4.3 4.3 0 01-1.93.07 4.28 4.28 0 004 2.97A8.6 8.6 0 012 18.4a12.1 12.1 0 006.56 1.92c7.88 0 12.18-6.53 12.18-12.18 0-.19 0-.37-.01-.56A8.7 8.7 0 0022.46 6z"/></svg>'
+    twitter: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.3 4.3 0 001.88-2.37 8.59 8.59 0 01-2.72 1.04 4.28 4.28 0 00-7.3 3.9A12.14 12.14 0 013.15 4.75a4.28 4.28 0 001.32 5.71 4.24 4.24 0 01-1.94-.54v.05a4.28 4.28 0 003.43 4.2 4.3 4.3 0 01-1.93.07 4.28 4.28 0 004 2.97A8.6 8.6 0 012 18.4a12.1 12.1 0 006.56 1.92c7.88 0 12.18-6.53 12.18-12.18 0-.19 0-.37-.01-.56A8.7 8.7 0 0022.46 6z"/></svg>',
+    wechat: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3C4.36 3 1 5.8 1 9.3c0 1.98 1.08 3.74 2.78 4.9L3.1 17l2.9-1.48c.79.24 1.63.37 2.5.37.31 0 .61-.02.9-.05a5.6 5.6 0 01-.4-2.1c0-3.28 3.14-5.94 7.02-5.94.27 0 .53.02.79.05C16.1 5.2 12.68 3 8.5 3zm-2.6 4.6a1 1 0 110-2 1 1 0 010 2zm5.2 0a1 1 0 110-2 1 1 0 010 2zm4.4 3.2c-3.42 0-6.2 2.26-6.2 5.05s2.78 5.05 6.2 5.05c.72 0 1.41-.11 2.05-.31L21 21l-.56-2.36c1.33-.91 2.16-2.29 2.16-3.84 0-2.79-2.78-5.05-6.2-5.05zm-2.1 3.4a.85.85 0 110-1.7.85.85 0 010 1.7zm4.2 0a.85.85 0 110-1.7.85.85 0 010 1.7z"/></svg>',
+    phone: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>'
   };
 
   var lang = "zh";
@@ -136,10 +138,14 @@
         '</div>';
     }
     (data.links || []).forEach(function (item) {
-      var url = safeUrl(item.url);
       var icon = ICONS[item.icon] || ICONS.globe;
-      rows += '<a href="' + esc(url) + '"' + linkAttrs(url) + '>' +
-        '<span class="contact-icon">' + icon + '</span>' + esc(item.label) + '</a>';
+      var inner = '<span class="contact-icon">' + icon + '</span>' + esc(item.label);
+      if (item.url) {
+        var url = safeUrl(item.url);
+        rows += '<a href="' + esc(url) + '"' + linkAttrs(url) + '>' + inner + '</a>';
+      } else {
+        rows += '<span class="contact-static">' + inner + '</span>';
+      }
     });
     return rows;
   }
@@ -206,11 +212,15 @@
         var url = safeUrl(l.url);
         return '<a href="' + esc(url) + '"' + linkAttrs(url) + '>' + esc(l.label) + '</a>';
       }).join('<span class="sep">·</span>');
+      var bullets = (p.bullets || []).map(function (b) {
+        return '<li>' + esc(t(b)) + '</li>';
+      }).join("");
       return '<article class="project-card" id="' + esc(p.id || "") + '">' +
         (p.image ? '<img class="project-shot" src="' + esc(p.image) + '" alt="' + esc(t(p.title)) + '" loading="lazy">' : '<div></div>') +
         '<div><h3>' + esc(t(p.title)) + '</h3>' +
         '<p class="desc">' + esc(t(p.desc)) + '</p>' +
         (results ? '<div class="result-strip">' + results + '</div>' : '') +
+        (bullets ? '<ul class="plain-list">' + bullets + '</ul>' : '') +
         (links ? '<div class="item-links">' + links + '</div>' : '') +
         '</div></article>';
     }).join("");
@@ -320,8 +330,10 @@
     var mobileNavBody = document.getElementById("mobile-nav-body");
     if (mobileNavBody) {
       var profileLinks = (data.links || []).map(function (l) {
+        var label = esc(l.label.split(":")[0]);
+        if (!l.url) return '<span>' + label + '</span>';
         var url = safeUrl(l.url);
-        return '<a href="' + esc(url) + '"' + linkAttrs(url) + '>' + esc(l.label.split(":")[0]) + '</a>';
+        return '<a href="' + esc(url) + '"' + linkAttrs(url) + '>' + label + '</a>';
       }).join("");
       mobileNavBody.innerHTML = '<div class="mobile-nav-links">' + navHtml() + '</div>' +
         (profileLinks ? '<div class="mobile-profile-links">' +
